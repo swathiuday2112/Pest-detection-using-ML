@@ -1,4 +1,4 @@
-# predict_leaf_with_infection_matplotlib.py
+#  predict_leaf_with_infection_matplotlib.py
 
 import tensorflow as tf
 from tensorflow.keras.preprocessing import image
